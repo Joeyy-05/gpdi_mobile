@@ -22,7 +22,7 @@ void main() async {
   // 1. Inisialisasi binding Flutter
   WidgetsFlutterBinding.ensureInitialized();
 
-  // 2. Terapkan bypass SSL untuk tahap development Docker
+  // 2. Terapkan bypass SSL urrrrrrrrrrntuk tahap development Docker
   HttpOverrides.global = MyHttpOverrides();
 
   // 3. Inisialisasi AuthProvider dan cek sesi login yang tersimpan
